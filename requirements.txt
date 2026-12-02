@@ -1,7 +1,7 @@
 fastmcp==3.4.10
 python-dotenv>=1.2.4
 PyGithub>=2.10.0
-httpx>=0.28.1
+httpx>=0.29.0
 solana>=0.42.0
 substrate-interface>=1.8.1
 rich>=15.0.0
