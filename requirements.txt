@@ -1,5 +1,5 @@
 fastmcp==3.4.10
-python-dotenv>=1.2.4
+python-dotenv>=1.2.5
 PyGithub>=2.10.0
 httpx>=0.29.0
 solana>=0.42.0
